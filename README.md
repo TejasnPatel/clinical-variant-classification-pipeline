@@ -1,4 +1,3 @@
-# clinical-variant-classification-pipeline
 # 🧬 Variant Interpretation Pipeline (ACMG-style)
 
 ## Overview
